@@ -1,1 +1,1 @@
-Moved to GitBook : 
+[Moved to GitBook](https://5up3r.gitbook.io/more-scp-alarm-wiki)
